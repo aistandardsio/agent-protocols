@@ -8,7 +8,7 @@ require (
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/grokify/oscompat v0.9.0
 	github.com/grokify/pidl v0.10.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/ogen-go/ogen v1.24.0
 	github.com/plexusone/omniobserve v0.12.1
 	github.com/plexusone/omniskill v0.12.1
